@@ -1,0 +1,346 @@
+<html>
+    <head>
+        <title>NIRO PROTFOLIO</title>
+        <style>
+            body {
+      font-family: 'Poppins', sans-serif;
+      background: #111;
+      color: #fff;
+      line-height: 1.6;
+            }
+
+             a { color: inherit; text-decoration: none; }
+
+             /* Reset & Global */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+             /* Navbar */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.8);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #f4b400;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      color: #f4b400;
+    }
+
+    /* Home Section */
+    .home {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center/cover;
+      padding: 0 20px;
+    }
+
+    .home h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .home h2 {
+      font-size: 24px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .home button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      background: #f4b400;
+      color: #111;
+      cursor: pointer;
+    }
+
+    .home button:hover {
+      background: #fff;
+      color: #000;
+    }
+
+     /* About Section */
+    section {
+      padding: 80px 10%;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about img {
+      width: 300px;
+      border-radius: 50%;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    }
+
+     .about-text {
+      max-width: 600px;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #f4b400;
+    }
+
+    .about-text p {
+      font-size: 16px;
+      color: #ccc;
+    }
+
+     /* Projects */
+    .projects h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 50px;
+      color: #f4b400;
+    }
+
+     .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+     .project-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+      /* Skills */
+    .skills h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #f4b400;
+    }
+
+    .skill-bar {
+      margin: 20px 0;
+    }
+
+     .skill-bar p {
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+      .bar {
+      height: 10px;
+      background: #333;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: #f4b400;
+      width: 0;
+    }
+
+    /* Contact */
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #f4b400;
+    }
+
+    .contact p {
+      margin: 5px 0;
+      font-size: 18px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      font-size: 24px;
+      color: #f4b400;
+    }
+    .social-icons a:hover {
+      color: #fff;
+    }
+
+     /* Footer */
+    footer {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+     /* Responsive */
+    @media(max-width:768px) {
+      .about { flex-direction: column; }
+      .home h1 { font-size: 36px; }
+    }
+
+        </style>
+    </head>
+    <body>
+         <!-- Navbar -->
+  <header>
+    <div class="logo">NIRO</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="home" id="home">
+    <h1>Hello, I'm NIRO</h1>
+    <h2>UI/UX Designer | Frontend Developer</h2>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">Hire Me</button>
+  </section>
+
+
+  <!-- About -->
+  <section id="about">
+    <div class="about">
+      <img src="C:\Users\NIROSAN\Pictures\niro.jpg" alt="Profile Picture">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>Hi! I'm Niro, a passionate UI/UX Designer. I create modern, responsive, and user-friendly designs that focus on great user experiences. My goal is to combine creativity and functionality to build stunning digital products.</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="C:\Users\NIROSAN\Pictures\Screenshots\Screenshot 2025-09-18 123250.png" alt="Project 1">
+        <h3> Figma Portfolio design </h3>
+        <p>A modern personal portfolio with respective design.</p>
+      </div>
+      <div class="project-card">
+        <img src="C:\Users\NIROSAN\Pictures\Product list.pdf and 2 more pages - Profile 1 - Microsoft​ Edge 25-08-2025 23_18_26.png" alt="Project 2">
+        <h3>UI Product List</h3>
+        <p>A  dashboard for analytics & products details.</p>
+      </div>
+      <div class="project-card">
+        <img src="C:\Users\NIROSAN\Pictures\Screenshots\Screenshot 2025-09-18 123332.png" alt="Project 3">
+        <h3> E-commerce Wireframe Design </h3>
+        <p>Creative e-commerce layout focusing on usability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skill-bar">
+      <p>HTML & CSS</p>
+      <div class="bar"><div class="bar-fill" data-skill="90"></div></div>
+    </div>
+    <div class="skill-bar">
+      <p>JavaScript</p>
+      <div class="bar"><div class="bar-fill" data-skill="70"></div></div>
+    </div>
+    <div class="skill-bar">
+      <p>UI/UX Design</p>
+      <div class="bar"><div class="bar-fill" data-skill="85"></div></div>
+      <div class="skill-bar">
+      <p>Digital Marketing</p>
+      <div class="bar"><div class="bar-fill" data-skill="68"></div></div>
+    </div>
+  </section>
+
+    <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: nirosantamil2004@gmail.com</p>
+    <p>Phone: +91 9080055057</p>
+  </section>
+
+    <!-- Footer -->
+  <footer>
+    <p>© 2025 NIRO | MY PROFILE</p>
+  </footer>
+    </body>
+
+    <!-- JavaScript -->
+  <script>
+    // Animate skill bars on scroll
+    const skillBars = document.querySelectorAll('.bar-fill');
+    const animateSkills = () => {
+      skillBars.forEach(bar => {
+        const value = bar.getAttribute('data-skill');
+        bar.style.width = value + '%';
+      });
+    };
+
+    window.addEventListener('scroll', () => {
+      const skillsSection = document.getElementById('skills');
+      const rect = skillsSection.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom >= 0) {
+        animateSkills();
+      }
+    });
+  </script>
+</body>
+</html>
